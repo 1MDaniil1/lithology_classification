@@ -1,0 +1,294 @@
+{
+  "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_squares4cm_resnet18_linear/features",
+  "features": "cnn",
+  "classes": [
+    "AATUF",
+    "ADTUF",
+    "AFWBX",
+    "AND",
+    "CLDTUF",
+    "CSPBX",
+    "DAC",
+    "DFWBX",
+    "GRAN",
+    "LATUF",
+    "LDTUF",
+    "MSMBX",
+    "MSPBX",
+    "OVB",
+    "PAND",
+    "RHY",
+    "SYEN"
+  ],
+  "selection": {
+    "leaves": 127,
+    "iterations": 150,
+    "n": 1963,
+    "accuracy": 0.499745287824758,
+    "top3": 0.7468160978094753,
+    "macro_f1_supported": 0.4628687399778838
+  },
+  "search": [
+    {
+      "leaves": 7,
+      "iterations": 25,
+      "n": 1963,
+      "accuracy": 0.4467651553744269,
+      "top3": 0.6418746816097809,
+      "macro_f1_supported": 0.4137287898559957
+    },
+    {
+      "leaves": 7,
+      "iterations": 50,
+      "n": 1963,
+      "accuracy": 0.48344370860927155,
+      "top3": 0.7086092715231788,
+      "macro_f1_supported": 0.4447227055658686
+    },
+    {
+      "leaves": 7,
+      "iterations": 100,
+      "n": 1963,
+      "accuracy": 0.489047376464595,
+      "top3": 0.7401935812531839,
+      "macro_f1_supported": 0.4505965619113452
+    },
+    {
+      "leaves": 7,
+      "iterations": 150,
+      "n": 1963,
+      "accuracy": 0.489047376464595,
+      "top3": 0.7503820682628629,
+      "macro_f1_supported": 0.45013033377114053
+    },
+    {
+      "leaves": 7,
+      "iterations": 250,
+      "n": 1963,
+      "accuracy": 0.48955680081507896,
+      "top3": 0.7590422822210902,
+      "macro_f1_supported": 0.4489092417256853
+    },
+    {
+      "leaves": 7,
+      "iterations": 400,
+      "n": 1963,
+      "accuracy": 0.49312277126846665,
+      "top3": 0.7682119205298014,
+      "macro_f1_supported": 0.45345283012081045
+    },
+    {
+      "leaves": 15,
+      "iterations": 25,
+      "n": 1963,
+      "accuracy": 0.4493122771268467,
+      "top3": 0.6367804381049414,
+      "macro_f1_supported": 0.4169242952568628
+    },
+    {
+      "leaves": 15,
+      "iterations": 50,
+      "n": 1963,
+      "accuracy": 0.47529291900152826,
+      "top3": 0.7050433010697912,
+      "macro_f1_supported": 0.43665095880671007
+    },
+    {
+      "leaves": 15,
+      "iterations": 100,
+      "n": 1963,
+      "accuracy": 0.48751910341314314,
+      "top3": 0.7427407030056037,
+      "macro_f1_supported": 0.4497416717955703
+    },
+    {
+      "leaves": 15,
+      "iterations": 150,
+      "n": 1963,
+      "accuracy": 0.4880285277636271,
+      "top3": 0.7498726439123791,
+      "macro_f1_supported": 0.4498006553079686
+    },
+    {
+      "leaves": 15,
+      "iterations": 250,
+      "n": 1963,
+      "accuracy": 0.4905756495160469,
+      "top3": 0.7600611309220581,
+      "macro_f1_supported": 0.4531186626855414
+    },
+    {
+      "leaves": 15,
+      "iterations": 400,
+      "n": 1963,
+      "accuracy": 0.49312277126846665,
+      "top3": 0.7620988283239939,
+      "macro_f1_supported": 0.4526653003471476
+    },
+    {
+      "leaves": 31,
+      "iterations": 25,
+      "n": 1963,
+      "accuracy": 0.4503311258278146,
+      "top3": 0.6388181355068773,
+      "macro_f1_supported": 0.4153490168380121
+    },
+    {
+      "leaves": 31,
+      "iterations": 50,
+      "n": 1963,
+      "accuracy": 0.4768211920529801,
+      "top3": 0.7096281202241467,
+      "macro_f1_supported": 0.441299914770204
+    },
+    {
+      "leaves": 31,
+      "iterations": 100,
+      "n": 1963,
+      "accuracy": 0.48650025471217523,
+      "top3": 0.7366276107997962,
+      "macro_f1_supported": 0.4523534872187169
+    },
+    {
+      "leaves": 31,
+      "iterations": 150,
+      "n": 1963,
+      "accuracy": 0.4905756495160469,
+      "top3": 0.7447784004075395,
+      "macro_f1_supported": 0.4545053521438178
+    },
+    {
+      "leaves": 31,
+      "iterations": 250,
+      "n": 1963,
+      "accuracy": 0.4915944982170148,
+      "top3": 0.7519103413143148,
+      "macro_f1_supported": 0.4540954718193597
+    },
+    {
+      "leaves": 31,
+      "iterations": 400,
+      "n": 1963,
+      "accuracy": 0.49312277126846665,
+      "top3": 0.7564951604686704,
+      "macro_f1_supported": 0.4547011847829014
+    },
+    {
+      "leaves": 63,
+      "iterations": 25,
+      "n": 1963,
+      "accuracy": 0.45389709628120223,
+      "top3": 0.6449312277126846,
+      "macro_f1_supported": 0.4211135066245073
+    },
+    {
+      "leaves": 63,
+      "iterations": 50,
+      "n": 1963,
+      "accuracy": 0.4768211920529801,
+      "top3": 0.7060621497707591,
+      "macro_f1_supported": 0.4386504717365066
+    },
+    {
+      "leaves": 63,
+      "iterations": 100,
+      "n": 1963,
+      "accuracy": 0.4926133469179827,
+      "top3": 0.7381558838512481,
+      "macro_f1_supported": 0.45487528313527537
+    },
+    {
+      "leaves": 63,
+      "iterations": 150,
+      "n": 1963,
+      "accuracy": 0.4951604686704024,
+      "top3": 0.7483443708609272,
+      "macro_f1_supported": 0.45724079865898126
+    },
+    {
+      "leaves": 63,
+      "iterations": 250,
+      "n": 1963,
+      "accuracy": 0.4936321956189506,
+      "top3": 0.7534386143657666,
+      "macro_f1_supported": 0.4533745620378009
+    },
+    {
+      "leaves": 63,
+      "iterations": 400,
+      "n": 1963,
+      "accuracy": 0.49617931737137033,
+      "top3": 0.7524197656647987,
+      "macro_f1_supported": 0.45694508827686564
+    },
+    {
+      "leaves": 127,
+      "iterations": 25,
+      "n": 1963,
+      "accuracy": 0.4589913397860418,
+      "top3": 0.6418746816097809,
+      "macro_f1_supported": 0.4257200613176522
+    },
+    {
+      "leaves": 127,
+      "iterations": 50,
+      "n": 1963,
+      "accuracy": 0.4803871625063678,
+      "top3": 0.7075904228222109,
+      "macro_f1_supported": 0.4450329465965974
+    },
+    {
+      "leaves": 127,
+      "iterations": 100,
+      "n": 1963,
+      "accuracy": 0.4956698930208864,
+      "top3": 0.7361181864493123,
+      "macro_f1_supported": 0.45549379539770846
+    },
+    {
+      "leaves": 127,
+      "iterations": 150,
+      "n": 1963,
+      "accuracy": 0.499745287824758,
+      "top3": 0.7468160978094753,
+      "macro_f1_supported": 0.4628687399778838
+    },
+    {
+      "leaves": 127,
+      "iterations": 250,
+      "n": 1963,
+      "accuracy": 0.49719816607233824,
+      "top3": 0.7534386143657666,
+      "macro_f1_supported": 0.4565667869406927
+    },
+    {
+      "leaves": 127,
+      "iterations": 400,
+      "n": 1963,
+      "accuracy": 0.499745287824758,
+      "top3": 0.7539480387162506,
+      "macro_f1_supported": 0.45832207733555386
+    }
+  ],
+  "sklearn_version": "1.9.1",
+  "feature_provenance": {
+    "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_squares4cm_resnet18_linear/train",
+    "backbone": "resnet18",
+    "cnn_dimension": 512,
+    "checkpoint_sha256": "4994d78e342e13e78b757d277db1519c9bc75d01714471dcfcb79d0f195281f0",
+    "epoch": 28,
+    "all_image_hashes_verified": true
+  },
+  "val": {
+    "n": 1963,
+    "accuracy": 0.499745287824758,
+    "top3": 0.7468160978094753,
+    "macro_f1_supported": 0.4628687399778838
+  },
+  "test": {
+    "n": 3896,
+    "accuracy": 0.2561601642710472,
+    "top3": 0.43762833675564683,
+    "macro_f1_supported": 0.1511645261336692
+  }
+}

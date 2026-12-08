@@ -1,0 +1,294 @@
+{
+  "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_tiles_resnet50_linear/features",
+  "features": "cnn",
+  "classes": [
+    "AATUF",
+    "ADTUF",
+    "AFWBX",
+    "AND",
+    "CLDTUF",
+    "CSPBX",
+    "DAC",
+    "DFWBX",
+    "GRAN",
+    "LATUF",
+    "LDTUF",
+    "MSMBX",
+    "MSPBX",
+    "OVB",
+    "PAND",
+    "RHY",
+    "SYEN"
+  ],
+  "selection": {
+    "leaves": 63,
+    "iterations": 150,
+    "n": 2667,
+    "accuracy": 0.3479565054368204,
+    "top3": 0.6029246344206974,
+    "macro_f1_supported": 0.25071280513346733
+  },
+  "search": [
+    {
+      "leaves": 7,
+      "iterations": 25,
+      "n": 2667,
+      "accuracy": 0.3689538807649044,
+      "top3": 0.5819272590926134,
+      "macro_f1_supported": 0.247470722754072
+    },
+    {
+      "leaves": 7,
+      "iterations": 50,
+      "n": 2667,
+      "accuracy": 0.35583052118485187,
+      "top3": 0.5946756655418073,
+      "macro_f1_supported": 0.2484670959912013
+    },
+    {
+      "leaves": 7,
+      "iterations": 100,
+      "n": 2667,
+      "accuracy": 0.35020622422197223,
+      "top3": 0.5973003374578177,
+      "macro_f1_supported": 0.24588006877156834
+    },
+    {
+      "leaves": 7,
+      "iterations": 150,
+      "n": 2667,
+      "accuracy": 0.3513310836145482,
+      "top3": 0.5909261342332208,
+      "macro_f1_supported": 0.24528077048131794
+    },
+    {
+      "leaves": 7,
+      "iterations": 250,
+      "n": 2667,
+      "accuracy": 0.3505811773528309,
+      "top3": 0.587551556055493,
+      "macro_f1_supported": 0.24280957480425588
+    },
+    {
+      "leaves": 7,
+      "iterations": 400,
+      "n": 2667,
+      "accuracy": 0.3445819272590926,
+      "top3": 0.5860517435320585,
+      "macro_f1_supported": 0.24070223072008348
+    },
+    {
+      "leaves": 15,
+      "iterations": 25,
+      "n": 2667,
+      "accuracy": 0.36520434945631797,
+      "top3": 0.5793025871766029,
+      "macro_f1_supported": 0.2478796466547878
+    },
+    {
+      "leaves": 15,
+      "iterations": 50,
+      "n": 2667,
+      "accuracy": 0.3539557555305587,
+      "top3": 0.5905511811023622,
+      "macro_f1_supported": 0.24784785300483794
+    },
+    {
+      "leaves": 15,
+      "iterations": 100,
+      "n": 2667,
+      "accuracy": 0.34570678665166854,
+      "top3": 0.5958005249343832,
+      "macro_f1_supported": 0.24541544921647027
+    },
+    {
+      "leaves": 15,
+      "iterations": 150,
+      "n": 2667,
+      "accuracy": 0.344206974128234,
+      "top3": 0.5969253843269592,
+      "macro_f1_supported": 0.24146899083135454
+    },
+    {
+      "leaves": 15,
+      "iterations": 250,
+      "n": 2667,
+      "accuracy": 0.34158230221222347,
+      "top3": 0.5958005249343832,
+      "macro_f1_supported": 0.23881034746868626
+    },
+    {
+      "leaves": 15,
+      "iterations": 400,
+      "n": 2667,
+      "accuracy": 0.3400824896887889,
+      "top3": 0.5913010873640795,
+      "macro_f1_supported": 0.23951226878165877
+    },
+    {
+      "leaves": 31,
+      "iterations": 25,
+      "n": 2667,
+      "accuracy": 0.36257967754030745,
+      "top3": 0.5789276340457443,
+      "macro_f1_supported": 0.2440973003244585
+    },
+    {
+      "leaves": 31,
+      "iterations": 50,
+      "n": 2667,
+      "accuracy": 0.35170603674540685,
+      "top3": 0.5860517435320585,
+      "macro_f1_supported": 0.24507935663599992
+    },
+    {
+      "leaves": 31,
+      "iterations": 100,
+      "n": 2667,
+      "accuracy": 0.34945631796025495,
+      "top3": 0.5935508061492314,
+      "macro_f1_supported": 0.2478403582056956
+    },
+    {
+      "leaves": 31,
+      "iterations": 150,
+      "n": 2667,
+      "accuracy": 0.34945631796025495,
+      "top3": 0.5931758530183727,
+      "macro_f1_supported": 0.2479290138202951
+    },
+    {
+      "leaves": 31,
+      "iterations": 250,
+      "n": 2667,
+      "accuracy": 0.34495688038995126,
+      "top3": 0.5935508061492314,
+      "macro_f1_supported": 0.24565385862400313
+    },
+    {
+      "leaves": 31,
+      "iterations": 400,
+      "n": 2667,
+      "accuracy": 0.33970753655793023,
+      "top3": 0.5961754780652418,
+      "macro_f1_supported": 0.24315148632231418
+    },
+    {
+      "leaves": 63,
+      "iterations": 25,
+      "n": 2667,
+      "accuracy": 0.35995500562429694,
+      "top3": 0.5804274465691789,
+      "macro_f1_supported": 0.24377821569551586
+    },
+    {
+      "leaves": 63,
+      "iterations": 50,
+      "n": 2667,
+      "accuracy": 0.35245594300712413,
+      "top3": 0.5853018372703412,
+      "macro_f1_supported": 0.24724098116646734
+    },
+    {
+      "leaves": 63,
+      "iterations": 100,
+      "n": 2667,
+      "accuracy": 0.35170603674540685,
+      "top3": 0.6040494938132733,
+      "macro_f1_supported": 0.25047769979587425
+    },
+    {
+      "leaves": 63,
+      "iterations": 150,
+      "n": 2667,
+      "accuracy": 0.3479565054368204,
+      "top3": 0.6029246344206974,
+      "macro_f1_supported": 0.25071280513346733
+    },
+    {
+      "leaves": 63,
+      "iterations": 250,
+      "n": 2667,
+      "accuracy": 0.34533183352080987,
+      "top3": 0.6021747281589801,
+      "macro_f1_supported": 0.2487552758856287
+    },
+    {
+      "leaves": 63,
+      "iterations": 400,
+      "n": 2667,
+      "accuracy": 0.3434570678665167,
+      "top3": 0.6036745406824147,
+      "macro_f1_supported": 0.2478198133738014
+    },
+    {
+      "leaves": 127,
+      "iterations": 25,
+      "n": 2667,
+      "accuracy": 0.3584551931008624,
+      "top3": 0.5808023997000374,
+      "macro_f1_supported": 0.24095209100814863
+    },
+    {
+      "leaves": 127,
+      "iterations": 50,
+      "n": 2667,
+      "accuracy": 0.35095613048368957,
+      "top3": 0.5916760404949382,
+      "macro_f1_supported": 0.24635036593900136
+    },
+    {
+      "leaves": 127,
+      "iterations": 100,
+      "n": 2667,
+      "accuracy": 0.344206974128234,
+      "top3": 0.6040494938132733,
+      "macro_f1_supported": 0.24579396104502613
+    },
+    {
+      "leaves": 127,
+      "iterations": 150,
+      "n": 2667,
+      "accuracy": 0.3460817397825272,
+      "top3": 0.6040494938132733,
+      "macro_f1_supported": 0.24885982063800013
+    },
+    {
+      "leaves": 127,
+      "iterations": 250,
+      "n": 2667,
+      "accuracy": 0.34195725534308213,
+      "top3": 0.6040494938132733,
+      "macro_f1_supported": 0.24722006143248967
+    },
+    {
+      "leaves": 127,
+      "iterations": 400,
+      "n": 2667,
+      "accuracy": 0.34158230221222347,
+      "top3": 0.6055493063367079,
+      "macro_f1_supported": 0.24672778575907892
+    }
+  ],
+  "sklearn_version": "1.9.1",
+  "feature_provenance": {
+    "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_tiles_resnet50_linear/train",
+    "backbone": "resnet50",
+    "cnn_dimension": 2048,
+    "checkpoint_sha256": "7692e72bdf988396ca517d32141463cdce8d57cb344d9830cbb7c0fb57f44980",
+    "epoch": 6,
+    "all_image_hashes_verified": true
+  },
+  "val": {
+    "n": 2667,
+    "accuracy": 0.3479565054368204,
+    "top3": 0.6029246344206974,
+    "macro_f1_supported": 0.25071280513346733
+  },
+  "test": {
+    "n": 1281,
+    "accuracy": 0.24512099921935987,
+    "top3": 0.41530054644808745,
+    "macro_f1_supported": 0.21009019629511005
+  }
+}

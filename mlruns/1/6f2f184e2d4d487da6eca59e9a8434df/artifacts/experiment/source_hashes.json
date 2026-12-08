@@ -1,0 +1,14 @@
+{
+  "source/run.py": "e160d46695e82360b4fac0106a8b3755613e32ffdab159f77ef23240bdebd99a",
+  "source/legacy/fusion_features_ce.py": "06c885e2a24e827343796432f9e8459899ab475973229258a5fa0ca3bd90a4dc",
+  "source/legacy/context_tiles.py": "e7c49542fd6b4e6005738c801be47bf03f7bf7a13bd3204c35a42d45a6ecdaf5",
+  "source/legacy/trees.py": "df4513dd2b34738b519aa237bc57a9eb6779fb063e73d3707227487438915751",
+  "source/legacy/pairwise_planes.py": "3496f12b09426c08d7014be7a246fc982dd3dae0f87eb35ab3314c020d2ccfa1",
+  "source/legacy/boost_resnet.py": "ed122578e753daca92a42bdbb0fe89a5fec7463e4e8987e432b73dc145eee1a4",
+  "source/legacy/extract_trained_resnet.py": "9a3a1fed594025e5bbc487db7f94282d0c30cb4b5514ac00ba58ce797b8bedec",
+  "source/legacy/cnn_backbones.py": "78a37bf483aa8388e53908bfeed7f5febd62848062d10a5d35e0fda62348fce4",
+  "source/legacy/core/plot_history.py": "10b62aa79b11cec0a6edf8df2f10a573667b6a2eea0d12be4b5792ca7176e813",
+  "source/legacy/core/models.py": "b7661f796d29be2ff8a4af23929a627d79913b211f92ac8210322429ac3d192d",
+  "source/legacy/core/frozen_features.py": "3de0553bba89cb5a1df730212a0caf14d3a78e514da02a1938ae06ef821cb771",
+  "source/legacy/core/experiment.py": "31b7b41426844c5ed071e9d51426c8aaa75c85351db707d039c0a86b6594f708"
+}

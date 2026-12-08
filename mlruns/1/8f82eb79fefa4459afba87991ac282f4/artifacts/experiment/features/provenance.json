@@ -1,0 +1,8 @@
+{
+  "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_squares4cm_resnet50_linear/train",
+  "backbone": "resnet50",
+  "cnn_dimension": 2048,
+  "checkpoint_sha256": "ce2915be5eda20dbdb4e2bb133eff5c361d1aa4d8785a8171e25211a240592b1",
+  "epoch": 30,
+  "all_image_hashes_verified": true
+}

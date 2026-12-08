@@ -1,0 +1,87 @@
+{
+  "train_val_shared_holes": [],
+  "counts": {
+    "train": {
+      "AATUF": 555,
+      "ADTUF": 110,
+      "CSPBX": 118,
+      "GRAN": 441,
+      "LATUF": 498,
+      "LDTUF": 149,
+      "MSMBX": 149,
+      "MSPBX": 77,
+      "OVB": 322,
+      "RHY": 152,
+      "PAND": 1578,
+      "AFWBX": 433,
+      "DAC": 794,
+      "SYEN": 489,
+      "AND": 1419,
+      "CLDTUF": 118,
+      "DFWBX": 49
+    },
+    "test": {
+      "CLDTUF": 119,
+      "DFWBX": 51,
+      "LDTUF": 36,
+      "MSPBX": 27,
+      "LATUF": 67,
+      "GRAN": 150,
+      "AATUF": 85,
+      "AFWBX": 35,
+      "PAND": 73,
+      "DAC": 70,
+      "SYEN": 115,
+      "ADTUF": 23,
+      "RHY": 32,
+      "OVB": 80,
+      "MSMBX": 62,
+      "CSPBX": 51,
+      "AND": 205
+    },
+    "val": {
+      "DFWBX": 138,
+      "SYEN": 245,
+      "PAND": 623,
+      "GRAN": 164,
+      "AFWBX": 167,
+      "OVB": 24,
+      "LATUF": 212,
+      "DAC": 253,
+      "AATUF": 281,
+      "AND": 399,
+      "MSPBX": 52,
+      "CSPBX": 109
+    }
+  },
+  "manifest_sha256": "8ef8ed3275565416fa81d65bca3935d6851e0bb6a267263c03fb4abce80a229d",
+  "test_shared_train_holes": [
+    [
+      "4",
+      "SP25-013"
+    ],
+    [
+      "4",
+      "SP25-016"
+    ],
+    [
+      "4",
+      "SP25-019"
+    ],
+    [
+      "4",
+      "VO25-002"
+    ]
+  ],
+  "test_shared_val_holes": [
+    [
+      "4",
+      "SP24-007"
+    ],
+    [
+      "4",
+      "SP25-014"
+    ]
+  ],
+  "image_hashes_verified": 11399
+}

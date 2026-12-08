@@ -1,0 +1,73 @@
+# Keep source (including legacy/core), scripts, README, pyproject.toml and uv.lock.
+# Keep small, reviewed reports/configs explicitly under docs/ or configs/.
+
+# Python environments, caches and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+/build/
+/dist/
+*.egg-info/
+
+# Training outputs and local experiment tracking
+/runs/
+/ml_runs/
+/mlartifacts/
+mlflow.db*
+*.log
+/events.out.tfevents.*
+**/events.out.tfevents.*
+
+# Dataset copies, feature caches, checkpoints and generated artifacts
+/data/
+/datasets/
+/artifacts/
+/checkpoints/
+/weights/
+/features/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+
+# Local secrets; sanitized templates can be versioned
+.env
+.env.*
+!.env.example
+!.env.template
+/secrets/
+*.key
+*.pem
+
+# Editor/OS temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Portable MLflow history is versioned; live/view databases remain local.
+/mlflow-view.db*
+/mlflow-history.tmp*
+/mlflow-view.tmp*
+# Omit large per-image inventories; retain aggregate audits and metrics.
+/mlruns/**/tiles.jsonl
+/mlruns/**/sampling_weights.csv

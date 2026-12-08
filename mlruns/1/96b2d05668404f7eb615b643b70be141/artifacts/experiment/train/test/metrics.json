@@ -1,0 +1,142 @@
+{
+  "accuracy": 0.2548767967145791,
+  "macro_f1": 0.1526564700793951,
+  "evaluated_classes": [
+    "AATUF",
+    "ADTUF",
+    "AFWBX",
+    "AND",
+    "CLDTUF",
+    "CSPBX",
+    "DAC",
+    "DFWBX",
+    "GRAN",
+    "LATUF",
+    "LDTUF",
+    "MSMBX",
+    "MSPBX",
+    "OVB",
+    "PAND",
+    "RHY",
+    "SYEN"
+  ],
+  "balanced_accuracy": 0.15022904599725853,
+  "per_class": {
+    "AATUF": {
+      "precision": 0.2534246575342466,
+      "recall": 0.07660455486542443,
+      "f1-score": 0.11764705882352941,
+      "support": 483.0
+    },
+    "ADTUF": {
+      "precision": 0.39285714285714285,
+      "recall": 0.09649122807017543,
+      "f1-score": 0.15492957746478872,
+      "support": 114.0
+    },
+    "AFWBX": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 165.0
+    },
+    "AND": {
+      "precision": 0.44729907773386035,
+      "recall": 0.5853448275862069,
+      "f1-score": 0.5070948469006722,
+      "support": 1160.0
+    },
+    "CLDTUF": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 220.0
+    },
+    "CSPBX": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 313.0
+    },
+    "DAC": {
+      "precision": 0.16192560175054704,
+      "recall": 0.3394495412844037,
+      "f1-score": 0.21925925925925926,
+      "support": 218.0
+    },
+    "DFWBX": {
+      "precision": 0.05555555555555555,
+      "recall": 0.026785714285714284,
+      "f1-score": 0.03614457831325301,
+      "support": 112.0
+    },
+    "GRAN": {
+      "precision": 0.36363636363636365,
+      "recall": 0.46017699115044247,
+      "f1-score": 0.40625,
+      "support": 113.0
+    },
+    "LATUF": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 129.0
+    },
+    "LDTUF": {
+      "precision": 0.8285714285714286,
+      "recall": 0.125,
+      "f1-score": 0.21722846441947566,
+      "support": 232.0
+    },
+    "MSMBX": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 108.0
+    },
+    "MSPBX": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 114.0
+    },
+    "OVB": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 108.0
+    },
+    "PAND": {
+      "precision": 0.010224948875255624,
+      "recall": 0.15151515151515152,
+      "f1-score": 0.019157088122605363,
+      "support": 33.0
+    },
+    "RHY": {
+      "precision": 1.0,
+      "recall": 0.4175257731958763,
+      "f1-score": 0.5890909090909091,
+      "support": 194.0
+    },
+    "SYEN": {
+      "precision": 0.4074074074074074,
+      "recall": 0.275,
+      "f1-score": 0.3283582089552239,
+      "support": 80.0
+    },
+    "accuracy": 0.2548767967145791,
+    "macro avg": {
+      "precision": 0.23064130493657695,
+      "recall": 0.15022904599725853,
+      "f1-score": 0.1526564700793951,
+      "support": 3896.0
+    },
+    "weighted avg": {
+      "precision": 0.3048840487358397,
+      "recall": 0.2548767967145791,
+      "f1-score": 0.24436600761564473,
+      "support": 3896.0
+    }
+  },
+  "loss": 8.458530580422227
+}

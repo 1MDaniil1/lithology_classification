@@ -1,0 +1,119 @@
+{
+  "kind": "forest",
+  "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_squares4cm_resnet18_linear/features",
+  "features": "cnn",
+  "classes": [
+    "AATUF",
+    "ADTUF",
+    "AFWBX",
+    "AND",
+    "CLDTUF",
+    "CSPBX",
+    "DAC",
+    "DFWBX",
+    "GRAN",
+    "LATUF",
+    "LDTUF",
+    "MSMBX",
+    "MSPBX",
+    "OVB",
+    "PAND",
+    "RHY",
+    "SYEN"
+  ],
+  "selection": {
+    "depth": 20,
+    "min_samples_leaf": 5,
+    "n": 1963,
+    "accuracy": 0.5231788079470199,
+    "top3": 0.7896077432501274,
+    "macro_f1_supported": 0.4706626537458481
+  },
+  "search": [
+    {
+      "depth": 5,
+      "min_samples_leaf": 5,
+      "n": 1963,
+      "accuracy": 0.45848191543555783,
+      "top3": 0.7310239429444727,
+      "macro_f1_supported": 0.3270723633080944
+    },
+    {
+      "depth": 5,
+      "min_samples_leaf": 20,
+      "n": 1963,
+      "accuracy": 0.4610290371879776,
+      "top3": 0.7259296994396333,
+      "macro_f1_supported": 0.3278893075326789
+    },
+    {
+      "depth": 10,
+      "min_samples_leaf": 5,
+      "n": 1963,
+      "accuracy": 0.5175751400916964,
+      "top3": 0.7906265919510953,
+      "macro_f1_supported": 0.4658378800259368
+    },
+    {
+      "depth": 10,
+      "min_samples_leaf": 20,
+      "n": 1963,
+      "accuracy": 0.521141110545084,
+      "top3": 0.7860417727967397,
+      "macro_f1_supported": 0.46432653985116823
+    },
+    {
+      "depth": 20,
+      "min_samples_leaf": 5,
+      "n": 1963,
+      "accuracy": 0.5231788079470199,
+      "top3": 0.7896077432501274,
+      "macro_f1_supported": 0.4706626537458481
+    },
+    {
+      "depth": 20,
+      "min_samples_leaf": 20,
+      "n": 1963,
+      "accuracy": 0.5191034131431482,
+      "top3": 0.7931737137035151,
+      "macro_f1_supported": 0.46607934025909736
+    },
+    {
+      "depth": null,
+      "min_samples_leaf": 5,
+      "n": 1963,
+      "accuracy": 0.5185939887926643,
+      "top3": 0.7890983188996434,
+      "macro_f1_supported": 0.4677662745368445
+    },
+    {
+      "depth": null,
+      "min_samples_leaf": 20,
+      "n": 1963,
+      "accuracy": 0.5185939887926643,
+      "top3": 0.7921548650025472,
+      "macro_f1_supported": 0.465619244449775
+    }
+  ],
+  "sklearn_version": "1.9.1",
+  "feature_provenance": {
+    "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_squares4cm_resnet18_linear/train",
+    "backbone": "resnet18",
+    "cnn_dimension": 512,
+    "checkpoint_sha256": "4994d78e342e13e78b757d277db1519c9bc75d01714471dcfcb79d0f195281f0",
+    "epoch": 28,
+    "all_image_hashes_verified": true
+  },
+  "val": {
+    "n": 1963,
+    "accuracy": 0.5231788079470199,
+    "top3": 0.7896077432501274,
+    "macro_f1_supported": 0.4706626537458481
+  },
+  "test": {
+    "n": 3896,
+    "accuracy": 0.25564681724845995,
+    "top3": 0.45431211498973306,
+    "macro_f1_supported": 0.1458973836059953
+  }
+}

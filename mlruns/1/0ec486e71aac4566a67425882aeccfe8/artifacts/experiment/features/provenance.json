@@ -1,0 +1,8 @@
+{
+  "source_run": "/mnt/kingston-linux/projects/lithology-experiments/runs/main_v3_tiles_resnet50_linear/train",
+  "backbone": "resnet50",
+  "cnn_dimension": 2048,
+  "checkpoint_sha256": "7692e72bdf988396ca517d32141463cdce8d57cb344d9830cbb7c0fb57f44980",
+  "epoch": 6,
+  "all_image_hashes_verified": true
+}

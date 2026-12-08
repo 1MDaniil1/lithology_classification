@@ -1,0 +1,16 @@
+{
+  "best_epoch": 6,
+  "selection_metric": "val_macro_f1",
+  "val": {
+    "accuracy": 0.3577052868391451,
+    "macro_f1": 0.2856868320286059,
+    "balanced_accuracy": 0.3106494056798312,
+    "loss": 3.6342104272351206
+  },
+  "test": {
+    "accuracy": 0.27400468384074944,
+    "macro_f1": 0.2216605309569084,
+    "balanced_accuracy": 0.25083415474618087,
+    "loss": 4.274412610421973
+  }
+}
