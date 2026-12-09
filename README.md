@@ -28,7 +28,7 @@ uv run --frozen python run.py --name context_transformer_v1 --context transforme
 # Без случайных аугментаций: убрать --augment, выбрать новое --name
 ```
 
-## Основная серия: scratch × heads × datasets
+## Основная серия:
 
 `bash run_main_suite.sh main_v1` выполняет 8 обучений: прямоугльные тайлы/квадратные тайлы x resnet18/resnet50 × linear/mlp. В каждом случае отдельный backbone с нуля, CNN-only, аугментации, балансировка, seed 42 (тренер), lr .001, до 200 эпох, patience 25. После выбора backbone по val: извлечение CNN-фичей один раз; HistGradientBoosting; DecisionTree; RandomForest. Все классификаторы работают в полной размерности признаков, без PCA. Выбор параметров исключительно по val macro-F1.
 
