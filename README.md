@@ -1,6 +1,9 @@
 # Lithology experiments 
 
-
+## MLflow (открыть http://127.0.0.1:5000 в браузере после запуска)
+```bash
+uv run --frozen mlflow ui --backend-store-uri "sqlite:///$PWD/mlflow.db" --host 127.0.0.1 --port 5000
+```
 
 ## Основные эксперименты
 
@@ -23,8 +26,6 @@ uv run --frozen python run.py --name full_imagenet_fusion_v1 --init imagenet --f
 uv run --frozen python run.py --name context_mean_v1 --context mean --batch 4 --augment --balance
 uv run --frozen python run.py --name context_transformer_v1 --context transformer --batch 4 --augment --balance
 # Без случайных аугментаций: убрать --augment, выбрать новое --name
-# MLflow (открыть http://127.0.0.1:5000)
-uv run --frozen mlflow ui --backend-store-uri "sqlite:///$PWD/mlflow.db" --host 127.0.0.1 --port 5000
 ```
 
 ## Что проверять
